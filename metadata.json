@@ -1,0 +1,6 @@
+{
+  "name": "LinkGuard Protocol Lab",
+  "description": "Interactive cryptographic challenge-response device pairing, host switching, and brute-force lockout simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
